@@ -1,0 +1,6 @@
+#required to download: 
+
+#BASH
+- FastAPI: 
+    - $ uv add fastapi[standard]
+    
