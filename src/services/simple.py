@@ -1,5 +1,0 @@
-import fastapi
-
-api = Fastapi()
-
-

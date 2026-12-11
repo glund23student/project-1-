@@ -4,3 +4,4 @@
 - FastAPI: 
     - $ uv add fastapi[standard]
     
+- uvicorn 
